@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """
 Custom integration to integrate planet_phase with Home Assistant.
 

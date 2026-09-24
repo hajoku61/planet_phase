@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """Fixtures for testing."""
 
 from typing import TYPE_CHECKING

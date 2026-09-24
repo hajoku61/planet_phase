@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """Adds config flow for planet_phase."""
 
 from __future__ import annotations

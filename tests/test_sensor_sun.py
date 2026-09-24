@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """Test sensor for simple integration."""
 
 from datetime import datetime
@@ -116,7 +118,7 @@ async def _get_test_states(hass: HomeAssistant, snapshot: SnapshotAssertion, exp
     # ids=lambda x: x if isinstance(x, str) else "",
 )
 @pytest.mark.asyncio
-async def test_sensor_time_transitions(  # noqa: PLR0913
+async def test_sensor_time_transitions(  # noqa: PLR0913, PLR0917
     hass: HomeAssistant, freezer: FrozenDateTimeFactory, snapshot: SnapshotAssertion, test_time: datetime, description: str, expected_state: str
 ) -> None:
     """Test sensor states at different time points."""

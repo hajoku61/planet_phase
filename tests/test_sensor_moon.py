@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """Test sensor for simple integration."""
 
 from datetime import datetime

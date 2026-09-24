@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """Constants for planet_phase."""
 
 from enum import StrEnum

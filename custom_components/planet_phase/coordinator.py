@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """DataUpdateCoordinator for planet_phase."""
 
 from __future__ import annotations

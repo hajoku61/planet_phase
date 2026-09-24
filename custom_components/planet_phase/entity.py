@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """PlanetPhaseEntity class."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """Runtime management for planets in the planet_phase integration."""
 
 from __future__ import annotations

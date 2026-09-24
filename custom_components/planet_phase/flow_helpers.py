@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Planet Phase contributors.
+
 """Helper functions for config flow."""
 
 from __future__ import annotations
