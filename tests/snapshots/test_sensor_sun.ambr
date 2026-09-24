@@ -2,11 +2,11 @@
 # name: test_sensor_time_transitions[test_time0-last_second_2025-night][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-down',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -31,13 +31,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -63.829237944793036,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 346.5211507852694,
       <PlanetStateKey.DISTANCE: 'distance'>: 147109398494.25494,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 173.58677237792628,
-      'icon': 'mdi:weather-moonset-down',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -73,11 +73,11 @@
 # name: test_sensor_time_transitions[test_time1-first_second_2026-night][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-down',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -102,13 +102,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -63.82987998257502,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 346.52970218211027,
       <PlanetStateKey.DISTANCE: 'distance'>: 147109398494.25494,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 173.59093754966437,
-      'icon': 'mdi:weather-moonset-down',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -144,11 +144,11 @@
 # name: test_sensor_time_transitions[test_time10-dst_spring_jump-night][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -173,13 +173,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -33.80591884414056,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 28.03682175980409,
       <PlanetStateKey.DISTANCE: 'distance'>: 149402254823.31873,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 203.04323304195015,
-      'icon': 'mdi:weather-moonset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -215,11 +215,11 @@
 # name: test_sensor_time_transitions[test_time11-just_before_earliest_sunrise-morning_twilight][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -244,13 +244,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -0.11245973169492107,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 52.095143705440385,
       <PlanetStateKey.DISTANCE: 'distance'>: 151959536718.27197,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 239.24483703112418,
-      'icon': 'mdi:weather-moonset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -286,11 +286,11 @@
 # name: test_sensor_time_transitions[test_time12-just_after_earliest_sunrise-morning_small_day][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-sunset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -315,13 +315,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: 0.10254127649375103,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 52.4726448457724,
       <PlanetStateKey.DISTANCE: 'distance'>: 151959518884.81616,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 239.74475465125482,
-      'icon': 'mdi:weather-sunset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -357,11 +357,11 @@
 # name: test_sensor_time_transitions[test_time13-just_before_earliest_sunset-evening_small_day][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-sunset-down',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-down',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -386,13 +386,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: 0.0053050050935535935,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 234.39165638884094,
       <PlanetStateKey.DISTANCE: 'distance'>: 147305406006.96384,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 62.0701918933304,
-      'icon': 'mdi:weather-sunset-down',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-down',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -428,11 +428,11 @@
 # name: test_sensor_time_transitions[test_time14-just_after_earliest_sunset-evening_twilight][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-down',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -457,13 +457,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -0.2139366659468071,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 234.76477596282038,
       <PlanetStateKey.DISTANCE: 'distance'>: 147305414923.69174,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 62.570038450667525,
-      'icon': 'mdi:weather-moonset-down',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -499,11 +499,11 @@
 # name: test_sensor_time_transitions[test_time15-year_overflow_last_sec-night][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-down',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -528,13 +528,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -63.829237944793036,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 346.5211507852694,
       <PlanetStateKey.DISTANCE: 'distance'>: 147109398494.25494,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 173.58677237792628,
-      'icon': 'mdi:weather-moonset-down',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -570,11 +570,11 @@
 # name: test_sensor_time_transitions[test_time2-first_hour_2026_to_check_localtime-night][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -599,13 +599,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -63.43812765253977,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 17.894774606542416,
       <PlanetStateKey.DISTANCE: 'distance'>: 147109264743.33643,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 188.5855619045737,
-      'icon': 'mdi:weather-moonset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -641,11 +641,11 @@
 # name: test_sensor_time_transitions[test_time3-midday_new_year-day][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-sunset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -670,13 +670,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: 18.139179265612984,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 173.7362980683261,
       <PlanetStateKey.DISTANCE: 'distance'>: 147100437182.71494,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 353.5317684331415,
-      'icon': 'mdi:weather-sunset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -712,11 +712,11 @@
 # name: test_sensor_time_transitions[test_time4-dst_spring-night][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -741,13 +741,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -33.80591884414056,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 28.03682175980409,
       <PlanetStateKey.DISTANCE: 'distance'>: 149402254823.31873,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 203.04323304195015,
-      'icon': 'mdi:weather-moonset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -783,11 +783,11 @@
 # name: test_sensor_time_transitions[test_time5-dst_autumn-night][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -812,13 +812,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -49.831605354119816,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 32.71500102990613,
       <PlanetStateKey.DISTANCE: 'distance'>: 148739046435.53494,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 200.91783252300397,
-      'icon': 'mdi:weather-moonset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -854,11 +854,11 @@
 # name: test_sensor_time_transitions[test_time6-just_before_sunset_summer-evening_small_day][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-sunset-down',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-down',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -883,13 +883,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: 0.18909562812122774,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 307.52492337951196,
       <PlanetStateKey.DISTANCE: 'distance'>: 152029354697.7329,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 120.18871066574229,
-      'icon': 'mdi:weather-sunset-down',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-sunset-down',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -925,11 +925,11 @@
 # name: test_sensor_time_transitions[test_time7-just_after_sunset_summer-evening_twilight][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-down',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -954,13 +954,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -0.02769758435305869,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 307.9020864254801,
       <PlanetStateKey.DISTANCE: 'distance'>: 152029390364.64453,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 120.68862700392884,
-      'icon': 'mdi:weather-moonset-down',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-down',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -996,11 +996,11 @@
 # name: test_sensor_time_transitions[test_time8-before_civil_dawn_winter-morning_nautical_twilight][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -1025,13 +1025,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -6.204548537794637,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 118.69654369847733,
       <PlanetStateKey.DISTANCE: 'distance'>: 147178895471.51147,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 288.1488963342952,
-      'icon': 'mdi:weather-moonset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
@@ -1067,11 +1067,11 @@
 # name: test_sensor_time_transitions[test_time9-after_civil_dawn_winter-morning_twilight][sensor.planet_phase_sun_phase]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'attribution': 'planet_phase',
-      'device_class': 'enum',
-      'friendly_name': 'planet_phase_sun phase',
-      'icon': 'mdi:weather-moonset-up',
-      'options': list([
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
+      <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'enum',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun phase',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
+      <SensorEntityCapabilityAttribute.OPTIONS: 'options'>: list([
         'night',
         'morning_astronomical_twilight',
         'morning_nautical_twilight',
@@ -1096,13 +1096,13 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <PlanetStateKey.ALTITUDE: 'altitude'>: -5.8696344807112935,
-      'attribution': 'planet_phase',
+      <EntityStateAttribute.ATTRIBUTION: 'attribution'>: 'planet_phase',
       <PlanetStateKey.AZIMUTH: 'azimuth'>: 119.05477346006616,
       <PlanetStateKey.DISTANCE: 'distance'>: 147178850887.87198,
       'elevation': 295,
-      'friendly_name': 'planet_phase_sun main_state',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'planet_phase_sun main_state',
       <PlanetStateKey.HOUR_ANGLE: 'hour_angle'>: 288.6487282664636,
-      'icon': 'mdi:weather-moonset-up',
+      <EntityStateAttribute.ICON: 'icon'>: 'mdi:weather-moonset-up',
       <PlanetStateKey.Iillumination: 'illumination'>: 100.0,
       'latitude': 48.69413582658938,
       'longitude': 9.418473690748216,
